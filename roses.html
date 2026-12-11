@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌹 Rose Garden 🌹</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="rose-page">
+
+    <div class="snow"></div>
+
+    <div class="overlay">
+
+        <button onclick="playRoseMusic()" class="music-button">
+            🎵 Play Music
+        </button>
+
+        <audio id="rose-music" loop>
+            <source src="roses/gluesong.mp3" type="audio/mpeg">
+        </audio>
+
+        <div class="letter-content">
+
+            <h1>🌹 Rose Garden 🌹</h1>
+
+            <p>
+                A small collection of roses for Vowvie.
+            </p>
+
+            <p>
+                Click a rose to discover its message.
+            </p>
+
+        </div>
+
+        <div class="rose-gallery">
+
+            <img src="roses/rose1.jpg" onclick="showRose(1)">
+            <img src="roses/rose2.jpg" onclick="showRose(2)">
+            <img src="roses/rose3.jpg" onclick="showRose(3)">
+            <img src="roses/rose4.jpg" onclick="showRose(4)">
+            <img src="roses/rose5.gif" onclick="showRose(5)">
+            <img src="roses/rose6.gif" onclick="showRose(6)">
+            <img src="roses/rose7.jpg" onclick="showRose(7)">
+            <img src="roses/rose8.jpg" onclick="showRose(8)">
+            <img src="roses/rose9.jpg" onclick="showRose(9)">
+            <img src="roses/rose10.jpg" onclick="showRose(10)">
+            <img src="roses/rose11.jpg" onclick="showRose(11)">
+            <img src="roses/rose12.jpg" onclick="showRose(12)">
+
+        </div>
+
+        <div id="rose-message" class="rose-message">
+
+            Click a rose 🌹
+
+        </div>
+
+        <br>
+
+        <a href="home.html" class="back-button">
+            🌹 Back Home
+        </a>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

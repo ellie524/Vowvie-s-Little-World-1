@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌙 Open When You Can't Sleep 🌙</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="openwhen-page">
+
+    <div class="snow"></div>
+
+    <div class="overlay">
+
+        <button onclick="playOpenWhenMusic()" class="music-button">
+            🎵 Play Music
+        </button>
+
+        <audio id="openwhen-music" loop>
+            <source src="openwhen/openwhenmusic.mp3" type="audio/mpeg">
+        </audio>
+
+        <div class="letter-content">
+
+            <h1>🌙 Open When You Can't Sleep 🌙</h1>
+
+            <p>Dear Vowvie,</p>
+
+            <p>
+                If you're reading this at some ridiculous hour of the night,
+                please know that you're not alone.
+            </p>
+
+            <p>
+                Sometimes the world feels much louder when everyone else has gone to sleep.
+            </p>
+
+            <p>
+                Thoughts become stronger.
+            </p>
+
+            <p>
+                Worries become bigger.
+            </p>
+
+            <p>
+                Every awkward thing you've ever done suddenly decides to replay itself.
+            </p>
+
+            <p>
+                But tonight doesn't need to be productive.
+            </p>
+
+            <p>
+                You don't need to solve every problem before morning.
+            </p>
+
+            <p>
+                Right now, all you need to do is exist.
+            </p>
+
+            <p>
+                Think about flower fields.
+            </p>
+
+            <p>
+                Think about music.
+            </p>
+
+            <p>
+                Think about your favourite stories.
+            </p>
+
+            <p>
+                Let tomorrow be tomorrow.
+            </p>
+
+            <p>
+                And if you still can't sleep...
+            </p>
+
+            <p>
+                I've prepared some additional sleep assistance.
+            </p>
+
+            <button onclick="startSleepProgramme()" class="music-button">
+                🌙 Need Extra Help Sleeping?
+            </button>
+
+        </div>
+
+        <div id="warning-box" style="display:none;">
+
+            <h2>⚠️ Warning ⚠️</h2>
+
+            <p>
+                To receive the full benefits of the Sleep Assistance Programme,
+                you must watch ALL of the videos.
+            </p>
+
+            <p>
+                No skipping.
+            </p>
+
+            <p>
+                No cheating.
+            </p>
+
+            <p>
+                No asking questions.
+            </p>
+
+            <button onclick="beginVideos()" class="music-button">
+                I Understand
+            </button>
+
+        </div>
+
+        <div id="video-section" style="display:none;">
+
+            <video id="video1">
+                <source src="openwhen/jumpscare1.mp4" type="video/mp4">
+            </video>
+
+            <video id="video2" style="display:none;">
+                <source src="openwhen/jumpscare2.mp4" type="video/mp4">
+            </video>
+
+            <video id="video3" style="display:none;">
+                <source src="openwhen/jumpscare3.mp4" type="video/mp4">
+            </video>
+
+            <video id="video4" style="display:none;">
+                <source src="openwhen/jumpscare4.mp4" type="video/mp4">
+            </video>
+
+        </div>
+
+        <div id="note-button" style="display:none;">
+
+            <button onclick="showNote()" class="music-button">
+                💌 Read Note
+            </button>
+
+        </div>
+
+        <div id="final-note" style="display:none;">
+
+            <p class="sleep-note">
+                Congratulations. hahahahahahah now you cant sleep!!
+            </p>
+
+            <p class="sleep-note">
+                If you've made it this far,
+                you're probably awake now.
+            </p>
+
+            <p class="sleep-note">
+                The Sleep Assistance Programme was a complete success.
+            </p>
+
+            <p class="sleep-note">
+                Side effects may include:
+                betrayal,
+                trust issues,
+                and a sudden desire to throw a pillow at me.
+            </p>
+
+            <p class="sleep-note">
+                You're welcome. 💖
+            </p>
+
+        </div>
+
+        <br>
+
+        <a href="openwhen.html" class="back-button">
+            💌 Back To Letters
+        </a>
+
+    </div>
+
+    <script>
+
+    const music = document.getElementById("openwhen-music");
+
+    function startSleepProgramme(){
+
+        document.getElementById("warning-box").style.display = "block";
+
+    }
+
+    function beginVideos(){
+
+        document.getElementById("warning-box").style.display = "none";
+
+        document.getElementById("video-section").style.display = "block";
+
+        document.body.classList.add("sleep-mode");
+
+        music.pause();
+
+        const v1 = document.getElementById("video1");
+        const v2 = document.getElementById("video2");
+        const v3 = document.getElementById("video3");
+        const v4 = document.getElementById("video4");
+
+        v1.play();
+
+        v1.onended = () => {
+
+            v1.style.display = "none";
+            v2.style.display = "block";
+            v2.play();
+
+        };
+
+        v2.onended = () => {
+
+            v2.style.display = "none";
+            v3.style.display = "block";
+            v3.play();
+
+        };
+
+        v3.onended = () => {
+
+            v3.style.display = "none";
+            v4.style.display = "block";
+            v4.play();
+
+        };
+
+        v4.onended = () => {
+
+            document.getElementById("note-button").style.display = "block";
+
+        };
+
+    }
+
+    function showNote(){
+
+        document.getElementById("final-note").style.display = "block";
+
+    }
+
+    </script>
+
+</body>
+</html>

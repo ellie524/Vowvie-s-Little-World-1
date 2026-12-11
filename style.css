@@ -1,0 +1,918 @@
+@import url('https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&display=swap');
+
+:root{
+    --cotton-candy-pink:#FFC1D9;
+    --baby-pink:#FFD6E7;
+    --lavender:#DCC6FF;
+    --baby-blue:#BDE0FE;
+    --butter-yellow:#FFF1A8;
+    --mint-green:#C8F7DC;
+    --peach:#FFD1BA;
+    --soft-white:#FFF9FC;
+    --hot-pink:#FF4F9A;
+    --dusty-rose:#8B5270;
+}
+
+body{
+    margin:0;
+    min-height:100vh;
+
+    background-image:url("backgrounds/pink checkered.jpg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-family:'Mochiy Pop One', sans-serif;
+}
+.overlay{
+
+    width:100%;
+
+    min-height:100vh;
+
+    position:relative;
+
+    text-align:center;
+}
+
+h1{
+    color:var(--hot-pink);
+    font-size:2rem;
+}
+
+.subtitle{
+    color:var(--dusty-rose);
+    margin-bottom:25px;
+}
+
+input{
+    width:250px;
+
+    padding:12px;
+
+    text-align:center;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:var(--baby-pink);
+
+    color:var(--dusty-rose);
+
+    font-family:'Mochiy Pop One', sans-serif;
+}
+
+button{
+    background:var(--cotton-candy-pink);
+
+    color:white;
+
+    border:none;
+
+    border-radius:15px;
+
+    padding:12px 25px;
+
+    cursor:pointer;
+
+    font-family:'Mochiy Pop One', sans-serif;
+
+    transition:0.3s;
+}
+
+button:hover{
+    background:var(--hot-pink);
+    transform:scale(1.05);
+}
+.world-map{
+
+    display:grid;
+
+    grid-template-columns:repeat(3, 1fr);
+
+    gap:20px;
+
+    margin-top:30px;
+
+    width:100%;
+}
+
+.sticker{
+
+    text-decoration:none;
+
+    color:#8B5270;
+
+    padding:15px;
+
+    border-radius:25px;
+
+    text-align:center;
+
+    border:3px solid #DCC6FF;
+
+    font-family:'Mochiy Pop One', sans-serif;
+
+    transition:0.3s;
+
+    box-shadow:0 6px 12px rgba(0,0,0,0.1);
+}
+
+.sticker:hover{
+
+    transform:scale(1.05);
+
+    border-color:#FF4F9A;
+}
+
+.letter{
+    background:#FFD1BA;
+}
+
+.photos{
+    background:#BDE0FE;
+}
+
+.videos{
+    background:#DCC6FF;
+}
+
+.songs{
+    background:#C8F7DC;
+}
+
+.nana{
+    background:#FFC1D9;
+}
+
+.creature{
+    background:#FFF1A8;
+}
+
+.dreams{
+    background:#DCC6FF;
+}
+
+.roses{
+    background:#FFD6E7;
+}
+
+.pokemon{
+    background:#BDE0FE;
+}
+
+.music-button{
+
+    position:fixed;
+
+    top:20px;
+
+    right:20px;
+
+    background:#FFC1D9;
+
+    color:#8B5270;
+
+    border:3px solid #DCC6FF;
+
+    border-radius:20px;
+
+    padding:10px 15px;
+
+    cursor:pointer;
+
+    font-family:'Mochiy Pop One', sans-serif;
+}
+.videos-page{
+
+    background-image:url("backgrounds/flower page background.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+}
+
+.videos-page .overlay{
+
+    background:rgba(255,249,252,0.82);
+
+    width:700px;
+
+    max-width:90%;
+
+    padding:40px;
+
+    border-radius:30px;
+
+    border:4px solid #DCC6FF;
+
+    backdrop-filter:blur(6px);
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+
+    text-align:center;
+}
+
+.video-gallery{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    gap:35px;
+
+    margin-top:30px;
+}
+
+video{
+
+    width:100%;
+
+    max-width:550px;
+
+    border-radius:20px;
+
+    border:4px solid #DCC6FF;
+
+    box-shadow:0 8px 15px rgba(0,0,0,0.15);
+}
+
+.video-note{
+
+    margin-top:40px;
+
+    color:#8B5270;
+
+    text-align:center;
+
+    font-size:14px;
+}
+
+.back-button{
+
+    text-decoration:none;
+
+    background:#FFC1D9;
+
+    color:#8B5270;
+
+    padding:12px 25px;
+
+    border-radius:20px;
+
+    border:3px solid #DCC6FF;
+
+    display:inline-block;
+
+    transition:0.3s;
+}
+
+.back-button:hover{
+
+    background:#FFD6E7;
+
+    transform:scale(1.05);
+}
+.song-gallery{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:25px;
+
+    align-items:center;
+
+    margin-top:30px;
+}
+
+audio{
+
+    width:100%;
+
+    max-width:450px;
+}
+
+.songs-page{
+
+    background-image:url("backgrounds/music background.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+
+}
+.openwhen{
+    background:#FFD6E7;
+}
+
+.hobbies{
+    background:#C8F7DC;
+}
+
+.cats{
+    background:#FFF1A8;
+}
+
+.scrapbook{
+    background:#FFC1D9;
+}
+
+.anime{
+    background:#DCC6FF;
+}
+
+.candy{
+    background:#FFD1BA;
+}
+.secret-rose{
+
+    position:fixed;
+
+    bottom:20px;
+
+    right:20px;
+
+    text-decoration:none;
+
+    font-size:24px;
+
+    opacity:0.5;
+
+    z-index:999999;
+
+    cursor:pointer;
+}
+.snow{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:100%;
+
+    pointer-events:none;
+
+    background-image:
+    radial-gradient(white 2px, transparent 2px),
+    radial-gradient(white 2px, transparent 2px),
+    radial-gradient(white 1px, transparent 1px);
+
+    background-size:
+    100px 100px,
+    150px 150px,
+    200px 200px;
+
+    animation:snowfall 15s linear infinite;
+
+    opacity:0.6;
+
+    z-index:900;
+}
+@keyframes snowfall{
+
+    from{
+        background-position:
+        0px 0px,
+        0px 0px,
+        0px 0px;
+    }
+
+    to{
+        background-position:
+        0px 1000px,
+        0px 700px,
+        0px 500px;
+    }
+}
+.nana-page{
+
+    background-image:url("backgrounds/flower page background.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+}
+   .nana-gallery{
+
+    display:grid;
+
+    grid-template-columns:repeat(3, 1fr);
+
+    gap:20px;
+
+    justify-items:center;
+
+    margin-top:30px;
+}
+.polaroid{
+
+    background:white;
+
+    padding:8px;
+
+    width:180px;
+
+    border-radius:15px;
+
+    box-shadow:0 8px 18px rgba(0,0,0,0.15);
+}
+    .polaroid img,
+.polaroid video{
+
+    width:100%;
+
+    height:250px;
+
+    object-fit:cover;
+
+    border-radius:10px;
+
+    display:block;
+}
+.cats-page{
+
+    background-image:url("backgrounds/nyan cat!!.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+}
+.cat-gallery{
+
+    display:grid;
+
+    grid-template-columns:repeat(3, 1fr);
+
+    gap:20px;
+
+    justify-items:center;
+
+    margin-top:30px;
+}
+   .anime-page{
+
+    background-image:url("backgrounds/⁺        ꔫ   ׅ      🍓⁺  ♡ ₊﹒.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+}
+.anime-gallery{
+
+    display:grid;
+
+    grid-template-columns:repeat(3, 1fr);
+
+    gap:20px;
+
+    justify-items:center;
+
+    margin-top:20px;
+
+    margin-bottom:40px;
+}
+.anime-gallery .polaroid{
+
+    background:white;
+
+    padding:10px;
+
+    width:180px;
+
+    border-radius:15px;
+
+    box-shadow:0 8px 18px rgba(0,0,0,0.15);
+}
+.anime-gallery img,
+.anime-gallery video{
+
+    width:100%;
+
+    height:250px;
+
+    object-fit:cover;
+
+    border-radius:10px;
+
+    display:block;
+}
+.openwhen-page{
+
+    background-image:url("backgrounds/1020065385329631876.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+}
+.openwhen-buttons{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+    margin-top:30px;
+}
+.open-btn{
+
+    text-decoration:none;
+
+    color:#8B5270;
+
+    background:white;
+
+    padding:18px;
+
+    border-radius:20px;
+
+    border:3px solid #DCC6FF;
+
+    box-shadow:0 8px 18px rgba(0,0,0,0.15);
+
+    transition:0.3s;
+}
+.open-btn:hover{
+
+    transform:scale(1.03);
+}
+.letter-content{
+
+    color:#000000;
+}.letter-content{
+
+    color:#000000;
+
+    max-width:800px;
+
+    margin:auto;
+
+    line-height:1.8;
+
+    padding:20px;
+}
+video{
+
+    width:100%;
+
+    max-width:500px;
+
+    display:block;
+
+    margin:auto;
+
+    border-radius:15px;
+}
+
+
+.sleep-note{
+
+    text-align:center;
+
+    color:#000000;
+
+    margin-top:15px;
+
+    font-style:italic;
+}
+
+#video-section video{
+
+    width:100%;
+
+    max-width:500px;
+
+    display:block;
+
+    margin:auto;
+
+    border-radius:15px;
+}
+
+#warning-box{
+
+    text-align:center;
+
+    color:black;
+
+    margin-top:20px;
+}
+#video-section{
+
+    display:none;
+
+    background:black;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    margin-top:30px;
+}
+#video-section video{
+
+    width:100%;
+
+    max-width:600px;
+
+    display:block;
+
+    margin:auto;
+}
+video{
+
+    width:100%;
+
+    max-width:600px;
+
+    display:block;
+
+    margin:auto;
+
+    border-radius:15px;
+}
+.letter-page{
+
+    background-image:url("backgrounds/letter.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+}
+.archive-page{
+
+    background-image:url("backgrounds/archive.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+
+    min-height:100vh;
+}
+.archive{
+
+    top: 50%;
+
+    left: 50%;
+
+    background:linear-gradient(
+        135deg,
+        #FFD6EC,
+        #FFE4F3
+    );
+
+}
+.teamnana-page{
+
+    background-image:url("teamnana/teamnanabackground.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+
+    min-height:100vh;
+}
+.nana-gallery{
+
+    display:grid;
+
+    grid-template-columns:repeat(3, 1fr);
+
+    gap:20px;
+
+    margin-top:30px;
+}
+.nana-gallery img{
+
+    width:100%;
+
+    height:250px;
+
+    object-fit:cover;
+
+    border-radius:15px;
+
+    display:block;
+}
+.rose-page{
+
+    background-image:url("backgrounds/rose.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+
+    min-height:100vh;
+}
+.rose-gallery{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:20px;
+
+    margin-top:30px;
+}
+.rose-gallery img{
+
+    width:100%;
+
+    height:250px;
+
+    object-fit:cover;
+
+    border-radius:15px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+.rose-gallery img:hover{
+
+    transform:scale(1.03);
+}
+.rose-message{
+
+    margin-top:30px;
+
+    padding:20px;
+
+    background:rgba(255,255,255,0.8);
+
+    border-radius:15px;
+
+    color:black;
+
+    font-size:18px;
+
+    text-align:center;
+}
+.daydream-page{
+
+    background-image:url("backgrounds/𝔉𝔬𝔫𝔡𝔬 𝔞𝔢𝔰𝔱𝔥𝔢𝔱𝔦𝔠.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+
+    min-height:100vh;
+}
+.dream-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4, 1fr);
+
+    gap:15px;
+
+    margin-top:30px;
+}
+.dream-grid button{
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:#ffd6ec;
+
+    cursor:pointer;
+
+    font-weight:bold;
+}
+.dream-message{
+
+    margin-top:30px;
+
+    padding:20px;
+
+    background:rgba(255,255,255,0.85);
+
+    border-radius:15px;
+
+    color:black;
+
+    text-align:center;
+
+    font-size:18px;
+}
+.candy-page{
+
+    background-image:url("backgrounds/candy.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+
+    min-height:100vh;
+}
+.candy-gallery{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:20px;
+
+    margin-top:30px;
+}
+.candy-gallery img{
+
+    width:100%;
+
+    height:250px;
+
+    object-fit:cover;
+
+    border-radius:15px;
+}
+.candy-rankings{
+
+    margin-top:30px;
+
+    background:rgba(255,255,255,0.8);
+
+    padding:20px;
+
+    border-radius:15px;
+
+    color:black;
+}
+.hobbies-page{
+    background-image:url("hobbiesandinterests/background.jpg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    min-height:100vh;
+}
+
+.interest-section{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.interest-section img{
+    width:300px;
+    height:250px;
+    object-fit:cover;
+    border-radius:15px;
+    margin:10px;
+}
+
+.note-box{
+    background:rgba(255,255,255,0.85);
+    color:black;
+    border-radius:15px;
+    padding:20px;
+    margin-top:15px;
+}
+.pokemon-page{
+
+    background-image:url("backgrounds/pokemon.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+
+    min-height:100vh;
+}
